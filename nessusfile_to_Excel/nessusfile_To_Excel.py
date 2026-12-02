@@ -71,7 +71,7 @@ def export_dataframe(df, output_file):
         df.to_excel(writer, index=False, sheet_name="Sheet1")
         sheet = writer.sheets["Sheet1"]
 
-        header_fill = PatternFill(start_color="B0C4DE", end_color="B0C4DE", fill_type="solid")
+        header_fill = PatternFill(start_color="#1E3A8A", end_color="B0C4DE", fill_type="solid")
         row_fill_1 = PatternFill(start_color="FFFFFF", end_color="FFFFFF", fill_type="solid")
         row_fill_2 = PatternFill(start_color="DDEBF7", end_color="DDEBF7", fill_type="solid")
 
