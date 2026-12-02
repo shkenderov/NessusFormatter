@@ -35,7 +35,7 @@ def csv_to_excel_with_pandas(csv_file_path, excel_file_path):
 
             # Define formats for header and rows
             header_format = workbook.add_format({
-                'bg_color': '#B0C4DE',  # Slightly darker blue for header
+                'bg_color': '#DC2626',  # Slightly darker blue for header
                 'bold': True,
                 'border': 1
             })
